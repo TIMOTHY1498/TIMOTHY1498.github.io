@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Roblox Studio inside Roblox (DISCONTINUED)",
+        "subtitle": "ROBLOX Scripting, UI Design, Luau",
+        "thumbnail": "assets/projects/ezstudio.png",
+        "details": "https://devforum.roblox.com/t/im-so-bored-at-studio-so-i-recreated-studio/4235371"
+    },
+    {
+        "title": "RoLuaNES",
+        "subtitle": "NES Emulation, Luau, EditableImage",
+        "thumbnail": "assets/projects/roluanes.png",
+        "details": "https://devforum.roblox.com/t/roluanes-nes-emulator-portted-on-roblox/4366694"
+    },
+    {
+        "title": "macOS inside Roblox",
+        "subtitle": "UI Design, ROBLOX Scripting",
+        "thumbnail": "assets/projects/macos.jpeg",
+        "details": "https://www.tiktok.com/@timothy1498_boi/photo/7710557290750922004?lang=id-ID"
+    },
+    {
+        "title": "Custom Egg Maker",
+        "subtitle": "EditableMesh, Luau, Game Development",
+        "thumbnail": "assets/projects/eggmaker.png",
+        "details": "https://www.roblox.com/games/124269385099272/Code-your-egg"
+    },
+    {
+        "title": "PLS Fruit (horror game)",
+        "subtitle": "Game Development, ROBLOX Scripting, UI Design, Luau",
+        "thumbnail": "assets/projects/plsfruit.png",
+        "details": "https://www.roblox.com/games/127985054891022/PLS-FRUIT"
+    }
+]
